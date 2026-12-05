@@ -1,0 +1,371 @@
+{
+ "also": [
+  {
+   "region": "MIDDLE EAST",
+   "fact": "Riyadh: Houthi missile intercepted",
+   "outlet": "ANADOLU"
+  },
+  {
+   "region": "EUROPE",
+   "fact": "Paris: 40 countries target shadow fleet",
+   "outlet": "AP"
+  },
+  {
+   "region": "SOUTH ASIA",
+   "fact": "Ladakh vote: 71.85% turnout",
+   "outlet": "THE HINDU"
+  },
+  {
+   "region": "NORTH AMERICA",
+   "fact": "Nasdaq -2.37%, S&P 500 -1.47%",
+   "outlet": "REUTERS"
+  },
+  {
+   "region": "NORTH AMERICA",
+   "fact": "TSMC adds $100bn in Arizona",
+   "outlet": "REUTERS"
+  },
+  {
+   "region": "EUROPE",
+   "fact": "WEF offers chair to ECB's Lagarde",
+   "outlet": "REUTERS"
+  },
+  {
+   "region": "AFRICA",
+   "fact": "Madagascar warrant for ex-president",
+   "outlet": "REUTERS"
+  },
+  {
+   "region": "AFRICA",
+   "fact": "Somalia cholera: 2,514 cases in a week",
+   "outlet": "WHO"
+  },
+  {
+   "region": "EUROPE",
+   "fact": "10 crew rescued off Istanbul",
+   "outlet": "XINHUA"
+  },
+  {
+   "region": "WORLD",
+   "fact": "Bitcoin breaks below $50,000",
+   "outlet": "FXSTREET"
+  },
+  {
+   "region": "NORTH AMERICA",
+   "fact": "New York: 2nd measles death",
+   "outlet": "ABC NEWS"
+  },
+  {
+   "region": "OCEANIA",
+   "fact": "Deep M6.4 quake near Fiji, 22:16 UTC",
+   "outlet": "USGS"
+  },
+  {
+   "region": "OCEANIA",
+   "fact": "FIBA U15: Australia, NZ reach finals",
+   "outlet": "FIBA"
+  },
+  {
+   "region": "AFRICA",
+   "fact": "S. Africa beat Bangladesh by 123 runs",
+   "outlet": "ESPN"
+  },
+  {
+   "region": "SOUTH AMERICA",
+   "fact": "Brazil Dosimetry Law review",
+   "outlet": "BULLETIN"
+  },
+  {
+   "region": "AFRICA",
+   "fact": "Nigeria NGX jumps 1.85%",
+   "outlet": "NAIRAMETRICS"
+  },
+  {
+   "region": "SCIENCE",
+   "fact": "~4,000 left NASA Goddard",
+   "outlet": "SCI. AMERICAN"
+  },
+  {
+   "region": "MIDDLE EAST",
+   "fact": "Hezbollah 'day of rage' sit-ins",
+   "outlet": "REUTERS"
+  }
+ ],
+ "cards": [
+  {
+   "chip": "44 YEARS",
+   "date_verdict": "4 Dec — return reported Friday dawn; Korea Herald 4 Dec 01:05 UTC, Reuters 4 Dec.",
+   "detail": "First such visit since 1982",
+   "headline": "Kim returns home after first state visit in 44 years",
+   "lat": 39.03,
+   "lon": 125.75,
+   "n": 4,
+   "place": "Pyongyang",
+   "region": "EAST ASIA · PYONGYANG",
+   "scene": "train",
+   "source": "KCNA · REUTERS",
+   "status": "OFFICIAL",
+   "why": ""
+  },
+  {
+   "chip": "40°C",
+   "date_verdict": "4 Dec — AFP/Reuters Friday reports of 40°C reached; overnight minimum 25.5°C, warmest night since Feb 2017 (Weatherzone).",
+   "detail": "Libraries opened as cooling hubs",
+   "headline": "Sydney swelters at 40°C under total fire bans",
+   "lat": -33.87,
+   "lon": 151.21,
+   "n": 5,
+   "place": "Sydney",
+   "region": "OCEANIA · SYDNEY — HEAT",
+   "scene": "thermometer",
+   "source": "AFP · REUTERS · BOM",
+   "status": "CONFIRMED",
+   "why": ""
+  },
+  {
+   "chip": "24-HOUR STRIKE",
+   "date_verdict": "4 Dec — general strike Friday 00:00–23:59; rail strike 21:00 Thu to 21:00 Fri (US Embassy alert, ENAC).",
+   "detail": "Rail stoppage ran to 21:00",
+   "headline": "Italy general strike halts trains and flights",
+   "lat": 41.9,
+   "lon": 12.5,
+   "n": 6,
+   "place": "Rome",
+   "region": "EUROPE · ITALY — STRIKE",
+   "scene": "station",
+   "source": "US EMBASSY · ENAC",
+   "status": "CONFIRMED",
+   "why": ""
+  },
+  {
+   "chip": "14M RECORDS",
+   "date_verdict": "4 Dec — Woolworths statement Friday 4 Dec; AAP 4 Dec 06:20 UTC. Wording: database held ~14M records.",
+   "detail": "No card or password data exposed",
+   "headline": "Woolworths says database of 14M records breached",
+   "lat": -33.87,
+   "lon": 151.21,
+   "n": 7,
+   "place": "Sydney",
+   "region": "OCEANIA · AUSTRALIA",
+   "scene": "phone",
+   "source": "WOOLWORTHS · AAP",
+   "status": "OFFICIAL",
+   "why": ""
+  },
+  {
+   "chip": "-5.01%",
+   "date_verdict": "4 Dec — Friday close; Yonhap 4 Dec 06:34 UTC.",
+   "detail": "Samsung Electronics fell 6.07%",
+   "headline": "KOSPI plunges 5.01% as AI worries hit chips",
+   "lat": 37.57,
+   "lon": 126.98,
+   "n": 8,
+   "place": "Seoul",
+   "region": "EAST ASIA · SEOUL — MARKETS",
+   "scene": "chart-down",
+   "source": "YONHAP · KOREA TIMES",
+   "status": "CONFIRMED",
+   "why": ""
+  },
+  {
+   "chip": "6.00%",
+   "date_verdict": "4 Dec — RBI decision Friday 10:00 IST = 04:30 UTC. It is a hike to 6.00%, not a hold.",
+   "detail": "5–1 vote; biggest since 2022",
+   "headline": "India's RBI hikes rates 50bp to 6.00%",
+   "lat": 19.08,
+   "lon": 72.88,
+   "n": 9,
+   "place": "Mumbai",
+   "region": "SOUTH ASIA · MUMBAI",
+   "scene": "gauge",
+   "source": "RBI · FORBES INDIA",
+   "status": "OFFICIAL",
+   "why": ""
+  },
+  {
+   "chip": "27 MONTHS",
+   "date_verdict": "4 Dec UTC — landed Thursday evening Caracas time; first reported AP 4 Dec 06:32 UTC. 817-day figure single-sourced, not used.",
+   "detail": "Arrest warrant still in place",
+   "headline": "González flies home after 27 months in exile",
+   "lat": 10.48,
+   "lon": -66.9,
+   "n": 10,
+   "place": "Caracas",
+   "region": "S. AMERICA · CARACAS",
+   "scene": "plane",
+   "source": "AP · ANADOLU",
+   "status": "CONFIRMED",
+   "why": ""
+  },
+  {
+   "chip": "IRGC SAYS 3",
+   "date_verdict": "4 Dec — IRGC 3-tanker claim Friday, IRNA 4 Dec 09:39 UTC. A separate 1-tanker claim was 3 Dec; unverified, tagged CLAIM.",
+   "detail": "No vessels named; unverified",
+   "headline": "Iran says 3 tankers hit mines near Hormuz",
+   "lat": 26.57,
+   "lon": 56.25,
+   "n": 11,
+   "place": "Hormuz",
+   "region": "MIDDLE EAST · HORMUZ — SHIPPING",
+   "scene": "ship",
+   "source": "IRNA · REUTERS",
+   "status": "CLAIM",
+   "why": ""
+  },
+  {
+   "chip": "5.5–3.5",
+   "date_verdict": "4 Dec — game 9 played Friday from 14:00 UTC; result draw, Sindarov leads 5.5–3.5.",
+   "detail": "41-move draw; game 10 Sunday",
+   "headline": "Gukesh holds draw; Sindarov still leads 5.5–3.5",
+   "lat": 46.2,
+   "lon": 6.14,
+   "n": 12,
+   "place": "Geneva",
+   "region": "EUROPE · GENEVA — CHESS",
+   "scene": "chess",
+   "source": "FIDE · SPORTSTAR",
+   "status": "CONFIRMED",
+   "why": ""
+  },
+  {
+   "chip": "6 MONTHS",
+   "date_verdict": "4 Dec — sentencing held Friday 09:30 ET = 14:30 UTC in Greenbelt; AP updated 4 Dec.",
+   "detail": "Plus a $2.25 million fine",
+   "headline": "Bolton gets 6 months over classified notes",
+   "lat": 39.0,
+   "lon": -76.88,
+   "n": 13,
+   "place": "Greenbelt",
+   "region": "N. AMERICA · MARYLAND",
+   "scene": "court",
+   "source": "AP · REUTERS · CNN",
+   "status": "CONFIRMED",
+   "why": ""
+  }
+ ],
+ "dateCheck": [
+  "3 Dec: Hormuz 1-tanker claim, Eisenkot defection, Assad-adviser charge, Le Pen–Meloni, UK MPs letter, Tesla–SpaceX report, Europa Clipper, Thai cyberattack, Flipkart CEO, Razorpay IPO",
+  "5 Dec: Fort Hood execution, Zaporizhzhia ceasefire — not Friday · 2 Dec: Bougainville vote, UNESCO bagel · 1–2 Dec: Epstein votes"
+ ],
+ "dateLine": "Friday 4 December 2026",
+ "footer": "Every story happened or was first reported on Friday 4 December 2026 (any time zone). Scenes are drawings, not photographs.",
+ "kicker": "THE WORLD IN ONE DAY",
+ "leads": [
+  {
+   "chip": "13 MOURNED",
+   "date_verdict": "4 Dec — Day of Mourning observed Friday; evening missile strike Friday ~21:22 local (19:22 UTC), Reuters 4 Dec.",
+   "detail": "Half-mast flags Friday for 13 killed 2–3 Dec; evening missiles killed 2 more, wounding 11+.",
+   "headline": "Kyiv mourns 13 — then missiles kill 2 more",
+   "lat": 50.45,
+   "lon": 30.52,
+   "n": 1,
+   "place": "Kyiv",
+   "region": "EUROPE · KYIV — WAR",
+   "scene": "candle",
+   "source": "REUTERS · AL JAZEERA · KYIV MAYOR",
+   "status": "CONFIRMED",
+   "why": "The mourning day itself came under fire — a fourth day of attacks."
+  },
+  {
+   "chip": "62 DEAD",
+   "date_verdict": "4 Dec — police announced the 62 toll Friday; Al Jazeera 4 Dec 07:57 UTC, Reuters via Nikkei 4 Dec. Unrest began Tuesday.",
+   "detail": "Police said Friday 62 were killed and 69 injured in riots since Tuesday; 11,000+ evacuated.",
+   "headline": "Papua unrest toll reaches 62 dead, police say",
+   "lat": -4.1,
+   "lon": 138.95,
+   "n": 2,
+   "place": "Wamena",
+   "region": "ASIA-PACIFIC · PAPUA — UNREST",
+   "scene": "fire",
+   "source": "REUTERS · AL JAZEERA · AP",
+   "status": "CONFIRMED",
+   "why": "Deadliest toll yet; unrest followed a dormitory attack, false reports."
+  },
+  {
+   "chip": "-6,000 JOBS",
+   "date_verdict": "4 Dec — BLS Employment Situation released Friday 08:30 ET = 13:30 UTC; Reuters 4 Dec 13:44 UTC. Result, not forecast.",
+   "detail": "Payrolls fell 6,000 vs forecasts near +90,000 (13:30 UTC). Jobless rate eased to 4.0%.",
+   "headline": "US economy unexpectedly loses 6,000 jobs",
+   "lat": 38.9,
+   "lon": -77.04,
+   "n": 3,
+   "place": "Washington",
+   "region": "NORTH AMERICA · WASHINGTON — ECONOMY",
+   "scene": "chart-down",
+   "source": "BLS · REUTERS · AL JAZEERA",
+   "status": "OFFICIAL",
+   "why": "With Sep–Oct revised down 78,000, days before the Fed's 9 Dec decision."
+  }
+ ],
+ "numbers": [
+  {
+   "label": "dead in Papua unrest",
+   "value": "62"
+  },
+  {
+   "label": "mourned in Kyiv (2–3 Dec)",
+   "value": "13"
+  },
+  {
+   "label": "US November payrolls",
+   "value": "-6,000"
+  },
+  {
+   "label": "Sydney heat, fire bans",
+   "value": "40°C"
+  },
+  {
+   "label": "Woolworths records exposed",
+   "value": "14M"
+  },
+  {
+   "label": "since N. Korea state visit",
+   "value": "44 yrs"
+  }
+ ],
+ "regionCount": 6,
+ "sourceCount": 26,
+ "storyCount": 31,
+ "subtitle": [
+  "Kyiv mourns 13",
+  "Papua toll 62",
+  "US jobs -6,000",
+  "Kim home, 44 years",
+  "Sydney 40°C",
+  "Sindarov leads 5.5–3.5"
+ ],
+ "timeline": [
+  {
+   "label": "Kim returns home",
+   "time": "01:05 UTC"
+  },
+  {
+   "label": "RBI hikes to 6.00%",
+   "time": "04:30 UTC"
+  },
+  {
+   "label": "Papua toll: 62",
+   "time": "07:57 UTC"
+  },
+  {
+   "label": "US jobs: -6,000",
+   "time": "13:30 UTC"
+  },
+  {
+   "label": "Madagascar warrant",
+   "time": "17:44 UTC"
+  },
+  {
+   "label": "Missiles hit Kyiv",
+   "time": "19:22 UTC"
+  },
+  {
+   "label": "TSMC adds $100bn",
+   "time": "20:06 UTC"
+  },
+  {
+   "label": "M6.4 quake near Fiji",
+   "time": "22:16 UTC"
+  }
+ ]
+}
